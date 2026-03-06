@@ -1,0 +1,66 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #000000;
+
+    /*background-color: #ffebb7*/
+}
+
+.container-buttons {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+button {
+    background-color: #79cb15;
+    border: none; /*sem borda*/
+    border-radius: 5px; /*curvatura da borda*/
+    color: #000000;
+    padding: 10px; /*tamanho dos quadradinhos do menu*/
+    cursor: pointer; /*mãozinha*/
+    font-weight: bold; /*negrito*/
+    width: 110px;
+}
+
+button:hover {
+    opacity: 0.8; /*quadrado do menu ao passar o mouse fica mais claro*/
+}
+
+ul {
+    list-style: none; /*retirar bolinha preta que apareçe quando queremos tópicos*/
+    display: grid; /*consigo dizer quantas linhas e colunas eu quero no meu layout*/
+    grid-template-columns: 200px 200px 200px; /*como já definir acima qtad colunas e linhas, aqui defino o espaço entre elas*/
+    gap: 20px; /*só possso usar o gap com o display 'grid ou flex'*/
+    justify-content: center; /*alinha os hamburger ao centro*/
+}
+
+li{
+    border: 2px solid #8133ff;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+img{
+    width: 100%; /* '100%' ocupa todo espaço disponível pra ela */
+    border-radius: 5px;
+}
+
+p {
+    color: #ffffff;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #79cb15;
+}
